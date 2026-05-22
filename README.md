@@ -36,4 +36,4 @@ g++ main.cpp -o movie_booking
 - Time library for date validation
 
 ## 👩‍💻 Author
-**Neha Khatri** — [GitHub](https://github.com/Nehu2021) · [LinkedIn](https://www.linkedin.com/in/neha-khatri-1a5917335/)
+**Neha Khatri** — [GitHub](https://github.com/neha-khatry) · [LinkedIn](https://www.linkedin.com/in/neha-khatri-1a5917335/)
