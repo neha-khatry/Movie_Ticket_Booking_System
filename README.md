@@ -19,10 +19,8 @@ Computer Engineering coursework at Kathmandu Engineering College.
 
 ## 🚀 How to Run
 
-### Option 1 — Run the .exe directly
-Download `finalproject.exe` and run it on Windows.
+Requires Windows (the code uses `<conio.h>`). Compile with MinGW:
 
-### Option 2 — Compile from source
 ```bash
 g++ main.cpp -o movie_booking
 ./movie_booking
